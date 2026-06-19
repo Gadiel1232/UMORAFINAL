@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMORA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <img src="assets/logo.png"
+     class="logo-nav"
+     alt="UMORA">
+
+        <ul class="menu">
+
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#caracteristicas">Características</a></li>
+    <li><a href="#modulos">Módulos</a></li>
+    <li><a href="#beneficios">Beneficios</a></li>
+    <li><a href="#contacto">Transforma tu Negocio</a></li>
+</ul>
+
+        <a href="mockups/login.html" class="cta-btn">
+    Ingresar al Sistema
+</a>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section id="inicio" class="hero">
+        <div class="bg-decoration"></div>
+
+        <div class="hero-text">
+
+            <span class="badge">
+                Plataforma Inteligente para Joyerías
+            </span>
+
+            <h1>
+                Gestión Inteligente para Joyeros y Artesanos
+            </h1>
+            <div class="gold-line"></div>
+
+            <p>
+                Controla inventarios, producción, ventas,
+                clientes y predicciones desde una sola plataforma.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#" class="btn-primary">
+                    Ver Módulos
+                </a>
+
+                <a href="mockups/login.html" class="btn-secondary">
+                    Ver Sistema
+                </a>
+                 <a href="informe.html" class="btn-secondary">
+        Ver Informe
+    </a>
+
+
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="assets/screenshots/inicio.png" alt="Sistema UMORA">
+
+        </div>
+
+    </section>
+
+<section id="modulos" class="modules">
+
+    <div class="section-title">
+
+        <span>Nuestros Módulos</span>
+
+        <h2>Todo lo que necesita una joyería moderna</h2>
+
+        <p>
+            UMORA integra todos los procesos de gestión
+            en una sola plataforma inteligente.
+        </p>
+
+    </div>
+
+    <div class="modules-container">
+
+        <div class="modules-buttons">
+
+            <button onclick="cambiarImagen('inicio.png','Módulo de Inicio','Vista general del sistema y resumen de indicadores.')">Inicio</button>
+
+            <button onclick="cambiarImagen('inventario.png','Módulo de Inventario','Control y seguimiento de stock en tiempo real.')">Inventario</button>
+
+            <button onclick="cambiarImagen('materia-prima.png','Módulo de Materia Prima','Gestión de oro, plata e insumos.')">Materia Prima</button>
+
+            <button onclick="cambiarImagen('produccion.png','Módulo de Producción','Control completo del proceso de fabricación.')">Producción</button>
+
+            <button onclick="cambiarImagen('ventas.png','Módulo de Ventas','Registro y administración de ventas.')">Ventas</button>
+
+            <button onclick="cambiarImagen('trabajos.png','Módulo de Trabajos','Seguimiento de pedidos y trabajos personalizados.')">Trabajos</button>
+
+            <button onclick="cambiarImagen('clientes.png','Módulo de Clientes','Administración de clientes y contactos.')">Clientes</button>
+
+            <button onclick="cambiarImagen('predicciones.png','Módulo de Predicciones','Análisis de tendencias y proyecciones.')">Predicciones</button>
+
+            <button onclick="cambiarImagen('reportes.png','Módulo de Reportes','Reportes ejecutivos y estadísticas.')">Reportes</button>
+
+            <button onclick="cambiarImagen('noticias.png','Módulo de Noticias','Información relevante del mercado.')">Noticias</button>
+
+            <button onclick="cambiarImagen('asistente-ia.png','Módulo de Asistente IA','Recomendaciones inteligentes para la toma de decisiones.')">Asistente IA</button>
+
+            <button onclick="cambiarImagen('configuracion.png','Módulo de Configuración','Personalización y ajustes del sistema.')">Configuración</button>
+
+        </div>
+
+        <div class="module-preview">
+
+            <img
+                id="module-image"
+                src="assets/screenshots/inicio.png"
+                alt="Inicio">
+
+        </div>
+
+        <div class="module-info">
+
+            <h3 id="module-title">
+                Módulo de Inicio
+            </h3>
+
+            <p id="module-description">
+                Vista general del sistema y resumen de indicadores.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+        <section id="caracteristicas" class="benefits">
+
+    <div class="section-title">
+
+        <span>Beneficios</span>
+
+        <h2>¿Por qué elegir UMORA?</h2>
+
+        <p>
+            Diseñado específicamente para asociaciones,
+            talleres y joyerías modernas.
+        </p>
+
+    </div>
+
+    <div class="benefits-grid">
+
+        <div class="benefit-card">
+            <h3>📦 Inventario Inteligente</h3>
+            <p>Control de stock en tiempo real.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>📈 Predicción de Mercado</h3>
+            <p>Análisis de tendencias de oro y plata.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>🤖 Asistente IA</h3>
+            <p>Recomendaciones para mejorar decisiones.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>📊 Reportes Ejecutivos</h3>
+            <p>Indicadores claros para la administración.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>⚡ Todo Integrado</h3>
+            <p>Un solo sistema para todos los procesos.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>🔒 Seguridad</h3>
+            <p>Acceso controlado según roles.</p>
+        </div>
+
+    </div>
+    <section id="beneficios" class="stats">
+
+    <div class="section-title">
+
+        <span>Impacto</span>
+
+        <h2>UMORA en Números</h2>
+
+        <p>
+            Una plataforma diseñada para optimizar la gestión
+            de asociaciones y joyerías modernas.
+        </p>
+
+    </div>
+
+    <div class="gold-divider"></div>
+
+    <div class="stats-grid">
+
+        
+
+<div class="stat-card">
+
+    <h3 class="counter" data-target="120">
+        0
+    </h3>
+
+    <p>Joyeros Registrados</p>
+
+</div>
+
+<div class="stat-card">
+
+    <h3 class="counter" data-target="15000">
+        0
+    </h3>
+
+    <p>Productos Gestionados</p>
+
+</div>
+
+<div class="stat-card">
+
+    <h3 class="counter" data-target="8500">
+        0
+    </h3>
+
+    <p>Ventas Registradas</p>
+
+</div>
+
+<div class="stat-card">
+
+    <h3 class="counter" data-target="95">
+        0
+    </h3>
+
+    <p>Precisión en Predicciones</p>
+
+</div>
+
+    </div>
+    
+
+</section>
+<section id="contacto" class="cta">
+
+    <div class="cta-content">
+
+        <span>Transforma tu Negocio</span>
+
+        <h2>
+            Gestiona tu joyería de forma inteligente con UMORA
+        </h2>
+
+        <p>
+            Controla inventario, producción, ventas,
+            clientes, reportes y predicciones desde
+            una única plataforma moderna.
+        </p>
+
+        <a href="mockups/login.html" class="cta-btn">
+            Ver Sistema
+        </a>
+
+    </div>
+
+</section>
+
+
+
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <img src="../assets/logo.png" alt="UMORA">
+
+        <h3>UMORA</h3>
+
+        <p>
+            Asociación de Joyeros y Artesanos.
+            Plataforma inteligente para la gestión
+            integral de joyerías.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#inicio">Inicio</a>
+            <a href="#modulos">Módulos</a>
+            <a href="#beneficios">Beneficios</a>
+
+        </div>
+
+        <div class="footer-info">
+
+            <p>El Alto - Bolivia</p>
+
+            <p>© 2025 UMORA. Todos los derechos reservados.</p>
+
+        </div>
+
+    </div>
+
+
+</footer>
+
+</section>
+
+<script src="js/main.js"></script>
+</body>
+
+</html>
